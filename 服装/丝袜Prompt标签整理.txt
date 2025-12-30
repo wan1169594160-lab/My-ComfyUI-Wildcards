@@ -1,0 +1,34 @@
+🧦 袜子结构与类型（结构与整体设计）
+all_sheer（通体薄透连裤袜）,
+reinforced_panty（裤部加固连裤袜）,
+control_top（美体型连裤袜）,
+shaping_panty（塑身型连裤袜）,
+pantyhose（连裤袜）,
+body_shapers（塑身型丝袜）,
+body_suit（连身型紧身衣袜）,
+business_sheer（商务型薄丝袜）,
+evening_sheers（晚装型丝袜）,
+knee_highs（齐膝袜）,
+sheer_to_the_waist（从脚到腰一致薄度）,
+sheers（薄透丝袜）,
+silken_sheers（丝质超薄丝袜）,
+ultra_sheer（超薄丝袜）
+
+👣 脚趾前端结构（袜尖设计）
+reinforced_toe（脚趾加固）,
+sandalfoot（凉鞋型全透袜尖）,
+shadow_toe（轻微加固脚趾）,
+demi_toe（半透脚趾）
+
+🧵 织法/材质/细节功能（辅助结构与功能）
+denier（丹尼尔数，厚度单位）,
+cotton_crotch（纯棉裤裆）,
+elasticity（弹性）,
+finishing（精加工处理）,
+fishnet（鱼网袜）,
+full_fashioned（全时装有缝线丝袜）,
+mock_seams（仿缝线设计）,
+non_run（防滑/防滑脱）,
+reinforced（加固区域）,
+sheer_support（薄支撑部位）,
+sandalfoot_hosiery（凉鞋脚尖丝袜）

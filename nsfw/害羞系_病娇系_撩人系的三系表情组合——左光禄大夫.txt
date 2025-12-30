@@ -1,0 +1,84 @@
+害羞系（Shy）
+
+1.  (blush, shy, looking_away) —— 脸红, 害羞, 移开视线
+2.  (embarrassed, nervous, sweating) —— 尴尬, 紧张, 冒汗
+3.  (side_glance, fidgeting, timid) —— 斜眼看, 坐立不安, 胆怯
+4.  (downcast_eyes, awkward_smile, avoiding_eye_contact) —— 低垂眼神,
+    尴尬笑, 避开眼神
+5.  (covering_face, pursed_lips, hands_clasped) —— 遮脸, 噘嘴, 双手交握
+6.  (covering_mouth, bashful, twitching_fingers) —— 捂嘴,
+    害羞（另一种表达）, 手指扭动
+7.  (nervous_smile, lowered_head, toeing_ground) —— 紧张笑, 低头,
+    脚尖摩地
+8.  (small_smile, side_glance, flushed_cheeks) —— 微笑, 斜视, 脸颊泛红
+9.  (biting_fingernail, timid_pose, fidgeting_legs) —— 咬指甲, 胆怯姿势,
+    抖腿
+10. (hesitant_gaze, sheepish_grin, covering_neck) —— 迟疑目光, 局促笑,
+    捂脖子
+11. (lowered_eyelids, embarrassed_smile, stiff_posture) —— 低垂眼皮,
+    尴尬笑, 僵硬姿态
+12. (hiding_face, nervous_hands, shy_look) —— 藏脸, 紧张的手, 害羞的眼神
+13. (ducking_head, flushed_ears, fiddling_hair) —— 缩头, 耳朵发红,
+    摆弄头发
+14. (timid_peek, awkward_pose, pressed_lips) —— 胆怯偷看, 尴尬姿势, 抿嘴
+15. (shy_grin, tilted_head, bashful_eyes) —— 害羞笑, 歪头, 害羞的眼神
+
+病娇系（Yandere）
+
+1.  (wide_eyes, blank_stare, crazy_smile) —— 睁大眼睛, 空洞凝视, 疯狂笑
+2.  (obsessive_stare, teary_eyes, sinister_smile) —— 痴迷凝视, 含泪眼,
+    阴森笑
+3.  (forced_smile, glare, twitching_eyes) —— 勉强的笑, 瞪视, 眼睛抽动
+4.  (crying_smile, deranged_expression, manic_smile) —— 含泪笑,
+    扭曲表情, 狂躁笑
+5.  (dark_aura, unsettling_grin, shadowed_eyes) —— 黑暗气场, 诡异笑,
+    阴影眼
+6.  (bloodstained_smile, dilated_pupils, shaking_shoulders) —— 血迹笑,
+    瞳孔放大, 颤抖肩膀
+7.  (broken_laugh, hollow_eyes, tilted_grin) —— 破碎的笑, 空洞眼神, 歪笑
+8.  (staring_widely, trembling_hands, unstable_expression) —— 瞪大眼,
+    颤抖的手, 不稳定表情
+9.  (veins_showing, twisted_smile, heavy_breathing) —— 青筋暴起, 扭曲笑,
+    粗重呼吸
+10. (unblinking_stare, nervous_grin, hunched_posture) —— 不眨眼凝视,
+    紧张笑, 驼背姿势
+11. (shadowed_grin, trembling_eyes, eerie_smile) —— 阴影笑, 颤抖的眼,
+    诡异笑
+12. (mad_laughter, obsessive_gaze, clenched_teeth) —— 狂笑, 痴迷凝视,
+    咬牙
+13. (tearful_grin, unstable_giggle, disheveled_hair) —— 含泪笑,
+    不稳的咯咯笑, 凌乱头发
+14. (dark_smirk, glazed_eyes, trembling_lips) —— 阴沉笑, 失焦眼神,
+    颤抖的嘴唇
+15. (obsessive_smile, glaring_eyes, shivering_body) —— 痴迷笑, 怒视眼神,
+    发抖的身体
+
+撩人系（Seductive / Flirty）
+
+1.  (bedroom_eyes, licking_lips, seductive_smile) —— 撩人眼神, 舔嘴唇,
+    撩人笑
+2.  (half_closed_eyes, tongue_out, playful_smirk) —— 半闭眼, 吐舌,
+    调皮笑
+3.  (sparkling_eyes, pout, mischievous_smile) —— 闪亮眼神, 噘嘴, 调皮笑
+4.  (biting_lip, sultry_gaze, flushed_cheeks) —— 咬唇, 妩媚凝视,
+    脸颊泛红
+5.  (smirk, coy_look, tilted_head) —— 傲慢笑, 撩人目光, 歪头
+6.  (alluring_smile, narrowed_eyes, playful_wink) —— 诱人笑, 眯眼,
+    调皮眨眼
+7.  (eye_contact, parted_lips, teasing_expression) —— 直视, 微张嘴唇,
+    挑逗表情
+8.  (seductive_pose, sly_smile, shining_eyes) —— 撩人姿势, 狡黠笑,
+    闪亮眼
+9.  (flirty_grin, shoulder_glance, inviting_smile) —— 撩人笑, 回眸,
+    邀请式笑
+10. (tongue_peek, alluring_eyes, playful_tease) —— 探舌, 妩媚眼神,
+    调皮挑逗
+11. (soft_smile, half_lidded_gaze, gentle_flirt) —— 温柔笑, 半阖眼神,
+    轻柔挑逗
+12. (mischievous_glance, suggestive_smile, parted_lips) —— 捉弄眼神,
+    暗示笑, 微张嘴唇
+13. (sparkling_gaze, pouty_smile, tilted_head) —— 闪亮凝视, 噘嘴笑, 歪头
+14. (playful_bite, sly_wink, alluring_expression) —— 调皮咬, 狡黠眨眼,
+    迷人表情
+15. (seductive_eyes, inviting_grin, flushed_expression) —— 撩人眼神,
+    邀请式笑, 脸红表情
